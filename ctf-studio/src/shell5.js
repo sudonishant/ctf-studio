@@ -10,6 +10,14 @@ window.SHELL_HEAD = `<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>CTF Studio v5 — Universal Crypto Workbench</title>
 <meta name="description" content="Offline CTF toolkit: 123 operations, universal cipher cracker, quadgram English model, CryptoHack library. 100% browser, no server.">
+<link rel="canonical" href="https://ctfstudio.neeshant.in/">
+<meta property="og:title" content="CTF Studio v5 — Universal Crypto Workbench">
+<meta property="og:description" content="Offline CTF toolkit with 123 operations, cipher cracker, quadgram model, and CryptoHack library — 100% browser-side.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ctfstudio.neeshant.in/">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="index, follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; object-src 'none'; base-uri 'self';">
 <meta name="theme-color" content="#070b12">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%23a78bfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpath d='M10 14V11a6 6 0 1 1 12 0v3' stroke='%2307131c' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3Crect x='8' y='14' width='16' height='11' rx='3' fill='%2307131c'/%3E%3Ccircle cx='16' cy='19.4' r='1.9' fill='%2322d3ee'/%3E%3C/svg%3E">
 <style>

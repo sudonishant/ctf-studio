@@ -163,7 +163,7 @@
           const id = `a-${i}-${arg.id}`;
           const st = 'style="font-size:9.5px;padding:2px 5px;background:var(--bg2);border:1px solid var(--line2);border-radius:5px;color:var(--ink);font-family:var(--mono);width:100%;outline:none"';
           if (arg.type === 'select') {
-            return `<select data-step="${i}" data-arg="${arg.id}" id="${id}" ${st}>` + arg.opts.map((o) => `<option ${o === v ? 'selected' : ''}>${o}</option>`).join('') + '</select>';
+            return `<select data-step="${i}" data-arg="${escapeHtml(arg.id)}" id="${escapeHtml(id)}" ${st}>` + arg.opts.map((o) => `<option ${o === v ? 'selected' : ''}>${escapeHtml(o)}</option>`).join('') + '</select>';
           }
           if (arg.type === 'checkbox') {
             return `<label style="display:flex;align-items:center;gap:5px;font-size:9.5px;color:var(--dim);cursor:pointer"><input type="checkbox" id="${id}" data-step="${i}" data-arg="${arg.id}" ${v ? 'checked' : ''} style="accent-color:var(--ac1);width:12px;height:12px">${arg.label}</label>`;
@@ -366,7 +366,6 @@
       closeMob();
     });
   }
-  const btnHistClear = document.createElement('button');
   if (el.hist) {
     el.hist.addEventListener('dblclick', () => { history = []; LS.set('hist', []); renderHistory(); toast('History clear'); });
   }

@@ -800,8 +800,8 @@
           ${solv.ops.length ? `<div style="font-size:11px;letter-spacing:.14em;color:#516b85;font-weight:800;margin-bottom:7px">OPS TO USE</div>
           <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px">${solv.ops.map(o => `<span style="font-size:11px;padding:4px 9px;border-radius:7px;background:rgba(34,211,238,.09);border:1px solid rgba(34,211,238,.3);color:#22d3ee">${o}</span>`).join('')}</div>` : ''}
           ${x.f && x.f.length ? `<div style="font-size:11px;letter-spacing:.14em;color:#516b85;font-weight:800;margin-bottom:7px">FILES</div>
-          <div style="display:flex;flex-direction:column;gap:4px">${x.f.map(f => `<a href="https://cryptohack.org/static/challenges/${f}" target="_blank" style="font-size:11.5px;color:#22d3ee;text-decoration:none;font-family:var(--mono)">📎 ${f.slice(0, 40)}</a>`).join('')}</div>` : ''}
-          <a href="https://cryptohack.org/challenges/${x.c}/" target="_blank" style="display:block;margin-top:16px;text-align:center;padding:9px;border-radius:9px;background:rgba(34,211,238,.12);border:1px solid rgba(34,211,238,.4);color:#22d3ee;text-decoration:none;font-size:12px;font-weight:700">CryptoHack par kholo →</a>`;
+          <div style="display:flex;flex-direction:column;gap:4px">${x.f.map(f => `<a href="https://cryptohack.org/static/challenges/${encodeURIComponent(f)}" target="_blank" rel="noopener noreferrer" style="font-size:11.5px;color:#22d3ee;text-decoration:none;font-family:var(--mono)">📎 ${String(f).replace(/</g, '&lt;').slice(0, 40)}</a>`).join('')}</div>` : ''}
+          <a href="https://cryptohack.org/challenges/${encodeURIComponent(x.c)}/" target="_blank" rel="noopener noreferrer" style="display:block;margin-top:16px;text-align:center;padding:9px;border-radius:9px;background:rgba(34,211,238,.12);border:1px solid rgba(34,211,238,.4);color:#22d3ee;text-decoration:none;font-size:12px;font-weight:700">CryptoHack par kholo →</a>`;
       };
       function detectSolvable(x) {
         const d = x.d || '';
